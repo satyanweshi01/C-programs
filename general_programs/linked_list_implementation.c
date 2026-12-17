@@ -20,7 +20,7 @@ void display(void);
 void insert(void);
 void deletion(void);
 void reverse(void); 
-
+int nodeCount(node* head);
 
 int main(void)
 {
@@ -33,6 +33,7 @@ while(1){
 		"type 4 to insert\n"
 		"type 5 to deletion\n"
 		"type 6 to reverse\n"
+		"type 7 to count the nodes\n"
 		"Enter the choice: ");
 	scanf("%d",&choice);
 	switch(choice)
@@ -48,6 +49,9 @@ while(1){
 			break;
 		case 6: reverse();
 			break;
+		case 7: int count = nodeCount(head);
+			printf("\nThe number of node in the linked list: %d\n\n",count);
+			break;
 		default: printf("Invalid choice. Reenter choice\n");
 	}
 	}
@@ -58,9 +62,7 @@ return 0;
 void append(void)
 
 {
-
 	display();
-
 	node *temp = malloc(sizeof(node));// creating a node
 	printf("Enter data: ");
 	scanf("%d",&temp->data);
@@ -225,4 +227,16 @@ void reverse(void)
 	head->next = connect;
 
 	display();
+}
+int nodeCount(node* head)
+{
+	node *temp = head;
+	int count = 0;
+
+	while(temp != NULL)
+	{
+		count++;
+		temp=temp->next;
+	}
+	return count;
 }
