@@ -37,13 +37,16 @@ int main(void)
 
 	//int i = 0; // index for infix_expr array
 	int j = 0; // index for postfix_expr array
+
 	// reading the expression
 	for (int i = 0; i<=expr_len; i++) //while(infix_expr[i] != ')')
 	{
 		// printf("%d\n",i); // iteration count
 		char curr_char = infix_expr[i];		// here infix_expr[i] is the current character
+
 		//printf("%c\n",curr_char);
 		//display(top);
+
 		if ((curr_char == '+')||(curr_char == '-')||(curr_char == '*')||(curr_char == '/')||(curr_char == '^')||(curr_char == '(')||(curr_char == ')'))//assuming only +,-,*,/,^ given as operator and rest are alphabet
 		{
 			//printf("@");
@@ -54,6 +57,7 @@ int main(void)
 					{
 						//printf("#\n");
 						//printf("%c\n",top->data);
+						
 						postfix_expr[j] = top->data;
 						printf("Poped1: %c\n",top->data);
 						top = pop(top);
