@@ -4,7 +4,7 @@ void bubble_sort(long int *elements, int n){
     long int temp;
     // sorting algorithm
     for (int j = 0; j < n-1; j++) //  each pass shrinks the unsorted portion
-
+    {        
         for (int k = 0; k < (n-j-1); k++) // -1 to prevent array out of bound. This is because for elements[k+1]
         {
             if (elements[k]>elements[k+1])
@@ -14,6 +14,7 @@ void bubble_sort(long int *elements, int n){
                 elements[k+1] = temp;
             }
         }
+    }
 }
 
 int main()
