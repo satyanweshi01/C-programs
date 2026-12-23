@@ -20,7 +20,7 @@ int main()
         rev_n/=10;
         counter++;
     }
-    
+    // brute force approach 
     int k = pow(10,counter-1);
     for (int j =0; j<counter; j++)
     {

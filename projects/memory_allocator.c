@@ -45,7 +45,7 @@ void* malloc(size_t size)// this returns a generic pointer
     
     if(!head) head = header;
     if(tail) tail->s.next = header;
-    tail =header;
+    tail = header;
     pthread_mutex_unlock(&global_malloc_lock);
 
     return (void*)(header+1); // header+1 because we donot want to access the header metadata, we wnat to access the actual memory segment here

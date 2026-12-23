@@ -10,7 +10,7 @@ int main()
 
     printf("Enter ending range: ");
     scanf("%d",&end_ran);
-
+    //brute force appoarch 
     for (n = st_ran;n <= end_ran; n++)
     {
         sum = 0;
